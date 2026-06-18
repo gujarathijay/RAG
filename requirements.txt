@@ -8,3 +8,9 @@ chromadb
 python-dotenv
 tiktoken
 pypdf
+pymupdf
+python-docx
+unstructured
+pdfminer
+docx2txt
+openpyxl

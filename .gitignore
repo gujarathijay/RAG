@@ -11,6 +11,6 @@ wheels/
 .env
 uv.lock
 .vscode/
-.env
-uv.lock
-.vscode/
+
+# Office temp files
+~$*
