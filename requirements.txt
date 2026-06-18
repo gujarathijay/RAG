@@ -14,3 +14,4 @@ unstructured
 pdfminer
 docx2txt
 openpyxl
+jq
